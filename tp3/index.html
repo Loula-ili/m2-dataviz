@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>TP3 - Carte choroplèthe des déchets en déchèterie</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 20px;
+    }
+    .tooltip {
+      position: absolute;
+      background: white;
+      border: 1px solid #999;
+      padding: 4px 8px;
+      font-size: 13px;
+      pointer-events: none;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tonnages de DEEE collectés en déchèterie par département</h1>
+
+  <div style="margin: 1.5rem 0;">
+    <label for="slider">Année : <span id="annee-label">2009</span></label><br>
+    <input id="slider" type="range" value="0" min="0" max="6" step="1" style="width: 280px;">
+  </div>
+
+  <div id="carte"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
